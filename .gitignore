@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.python-version
+venv/
+.env
+.env.*
+.pytest_cache/
+.pyre/
+.mypy_cache/
+
+# SQLite / database
+*.sqlite3
+*.db
+
+# VS Code
+.vscode/
+.history/
+
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Logs
+logs/
+*.log
+
+# IDEs
+.idea/
+*.iml
+
+# Frontend build outputs
+/public/build/
+
+# Chroma/AI data
+backend/chromadb_data/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Misc
+*.swp
+*~
+
+# Local configs
+local_settings.py
+
+# Ignore generated test output
+backend/test_res.txt
+backend/debug_out.txt
